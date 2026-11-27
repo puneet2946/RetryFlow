@@ -1,0 +1,36 @@
+{
+  "name": "retryflow",
+  "version": "1.0.0",
+  "description": "A configurable async retry utility with exponential backoff, jitter, timeouts and cancellation.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "retry",
+    "async",
+    "promise",
+    "exponential-backoff",
+    "javascript",
+    "api",
+    "timeout",
+    "abort-controller"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}

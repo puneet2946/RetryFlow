@@ -20,13 +20,13 @@ RetryFlow helps developers handle temporary failures in asynchronous operations 
 ## Installation
 
 ```bash
-npm install retryflow
+npm install @puneet2946/retryflow
 ```
 
 ## Quick Start
 
 ```javascript
-import retry from "retryflow";
+import retry from "@puneet2946/retryflow";
 
 const result = await retry(
   async () => {
@@ -176,7 +176,7 @@ Cancellation rejects the retry operation with an `AbortError`.
 RetryFlow exports a custom `RetryError` class.
 
 ```javascript
-import retry, { RetryError } from "retryflow";
+import retry, { RetryError } from "@puneet2946/retryflow";
 
 try {
   await retry(operation, {

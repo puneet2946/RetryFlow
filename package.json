@@ -1,5 +1,5 @@
 {
-  "name": "retryflow",
+  "name": "@puneet2946/retryflow",
   "version": "1.0.0",
   "description": "A configurable async retry utility with exponential backoff, jitter, timeouts and cancellation.",
   "type": "module",
